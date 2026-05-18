@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js" defer></script>
+    <title>Contatos</title>
+</head>
+
+<body>
+    <div class="container">
+
+
+    <h1>Cadastrar Contato</h1>
+    <div class="row">
+        <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" required>
+        </div>
+        <div class="campo">
+            <label for="celular">Celular</label>
+            <input type="text" id="celular" required>
+        </div>
+        <div class="campo">
+            <label for="Foto">Foto</label>
+            <input type="text" id="foto" required>
+        </div>
+        <div class="campo">
+            <label for="email">Email</label>
+            <input type="text" id="email" required>
+        </div>
+        <div class="campo">
+            <label for="endereco">Endereço</label>
+            <input type="text" id="endereco" required>
+        </div>
+        <div class="campo">
+            <label for="cidade">Cidade</label>
+            <input type="text" id="cidade" required>
+        </div>
+        <div class="row">
+            <button id="btn">Salvar</button>
+        </div>
+
+        <div class="resultado">
+            <div class="tabela-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>Celular</th>
+                            <th>Foto</th>
+                            <th>Email</th>
+                            <th>Endereço</th>
+                            <th>Cidade</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
